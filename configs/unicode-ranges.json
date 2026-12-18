@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "baisong-unicode-ranges-v1",
+  "unicodeVersion": "17.0",
+  "note": "Assigned Han code points only. Every range below is fully assigned in Unicode 17.0, so a range is equivalent to its code point count. Counts verified against https://www.unicode.org/versions/stats/charcountv17_0.html (2026-11).",
+  "ranges": {
+    "URO": {
+      "label": "CJK Unified Ideographs (基本区)",
+      "start": 19968,
+      "end": 40959,
+      "count": 20992
+    },
+    "ExtA": {
+      "label": "CJK Extension A (扩展 A)",
+      "start": 13312,
+      "end": 19903,
+      "count": 6592
+    },
+    "ExtB": {
+      "label": "CJK Extension B (扩展 B)",
+      "start": 131072,
+      "end": 173791,
+      "count": 42720
+    },
+    "ExtC": {
+      "label": "CJK Extension C (扩展 C)",
+      "start": 173824,
+      "end": 177983,
+      "count": 4160
+    },
+    "ExtD": {
+      "label": "CJK Extension D (扩展 D)",
+      "start": 177984,
+      "end": 178205,
+      "count": 222
+    },
+    "ExtE": {
+      "label": "CJK Extension E (扩展 E)",
+      "start": 178208,
+      "end": 183981,
+      "count": 5774
+    },
+    "ExtF": {
+      "label": "CJK Extension F (扩展 F)",
+      "start": 183984,
+      "end": 191456,
+      "count": 7473
+    },
+    "ExtG": {
+      "label": "CJK Extension G (扩展 G)",
+      "start": 196608,
+      "end": 201546,
+      "count": 4939
+    },
+    "ExtH": {
+      "label": "CJK Extension H (扩展 H)",
+      "start": 201552,
+      "end": 205743,
+      "count": 4192
+    },
+    "ExtI": {
+      "label": "CJK Extension I (扩展 I)",
+      "start": 191472,
+      "end": 192093,
+      "count": 622
+    },
+    "ExtJ": {
+      "label": "CJK Extension J (扩展 J)",
+      "start": 205744,
+      "end": 210041,
+      "count": 4298
+    },
+    "Compat": {
+      "label": "CJK Compatibility Ideographs, U+F900–U+FA6D (兼容汉字)",
+      "start": 63744,
+      "end": 64109,
+      "count": 366
+    },
+    "CompatB": {
+      "label": "CJK Compatibility Ideographs, U+FA70–U+FAD9 (兼容汉字续)",
+      "start": 64112,
+      "end": 64217,
+      "count": 106
+    },
+    "CompatSupp": {
+      "label": "CJK Compatibility Ideographs Supplement (兼容补充)",
+      "start": 194560,
+      "end": 195101,
+      "count": 542
+    }
+  },
+  "ivd": {
+    "label": "Ideographic Variation Database",
+    "version": "2025-07-14",
+    "sequenceCount": 29635,
+    "url": "https://www.unicode.org/ivd/data/2025-07-14/IVD_Sequences.txt"
+  }
+}

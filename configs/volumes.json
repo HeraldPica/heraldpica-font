@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "baisong-volumes-v1",
+  "maxGlyphsPerFont": 65535,
+  "note": "Glyph budgets for the three planned TTF/OTF volumes. maxGlyphsPerFont is maxp.numGlyphs, a uint16 field, so 65535 is a hard limit per font file. Counts come from data/unicode-ranges.json (Unicode 17.0).",
+  "volumes": [
+    {
+      "id": "v1",
+      "title": "卷一 · 基本区 + 扩展 A",
+      "family": "Baisong",
+      "ranges": ["URO", "ExtA"],
+      "ivd": false,
+      "overhead": {
+        "ascii": 95,
+        "punctuation": 120,
+        "vertical": 60
+      },
+      "notes": "Compat / CompatSupp are mapped to the canonical URO glyph and add no glyphs."
+    },
+    {
+      "id": "v2",
+      "title": "卷二 · 扩展 B–F",
+      "family": "Baisong Shiyi",
+      "ranges": ["ExtB", "ExtC", "ExtD", "ExtE", "ExtF"],
+      "ivd": false,
+      "overhead": {
+        "ascii": 0,
+        "punctuation": 0,
+        "vertical": 0
+      },
+      "notes": "The tight volume: no room for anything but the assigned code points."
+    },
+    {
+      "id": "v3",
+      "title": "卷三 · 扩展 G–J + IVD",
+      "family": "Baisong Shiyi",
+      "ranges": ["ExtG", "ExtH", "ExtI", "ExtJ"],
+      "ivd": true,
+      "overhead": {
+        "ascii": 95,
+        "punctuation": 0,
+        "vertical": 0
+      },
+      "notes": "IVD variants need one glyph per variation sequence."
+    }
+  ]
+}
